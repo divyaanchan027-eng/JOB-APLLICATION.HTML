@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>FORM</title>
+
+<style>
+body {
+    background-color: beige;
+    font-family: Arial;
+}
+
+form {
+    background-color: white;
+    width: 450px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: dark brown;
+    border: double;
+    text-align: center;
+    padding: 10px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, textarea {
+    margin-top: 5px;
+    padding: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"] {
+    width: 95%;
+    box-sizing: border-box;
+}
+
+textarea {
+    width: 95%;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: brown;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<form>
+<h1>JOB APPLICATION</h1>
+
+<label>NAME</label><br>
+<input type="text" autocomplete="name" required>
+<br><br>
+
+<label>EMAIL</label><br>
+<input type="email" placeholder="Enter Your Email" required>
+<br><br>
+
+<label>PHONE NUMBER</label><br>
+<input type="tel" name="phone" maxlength="10"
+pattern="[0-9]{10}" required>
+<br><br>
+
+<label>DATE OF BIRTH</label><br>
+<input type="date" name="bday">
+<br><br>
+
+<label>GENDER</label><br>
+<input type="radio" name="gender" value="female"> FEMALE
+<input type="radio" name="gender" value="male"> MALE
+<input type="radio" name="gender" value="other"> OTHER
+<br><br>
+
+<label>SKILL:</label><br>
+<input type="checkbox" name="skill" value="python"> PYTHON
+<input type="checkbox" name="skill" value="java"> JAVA
+<input type="checkbox" name="skill" value="data analysis"> DATA ANALYSIS
+<input type="checkbox" name="skill" value="AI analysis"> AI ANALYSIS
+<br><br>
+
+<label>EXPERIENCE:</label><br>
+<input type="radio" name="experience" value="fresher"> Fresher
+<input type="radio" name="experience" value="experienced"> Experienced
+<br><br>
+
+<label>HOW MANY YEARS OF EXPERIENCE?</label><br>
+<input type="number" min="0" placeholder="Enter years">
+<br><br>
+
+<label>IF EXPERIENCE, WHAT IS THE PREVIOUS ROLE?</label><br>
+<input type="text" name="role">
+<br><br>
+
+<label>UPLOAD RESUME:</label><br>
+<input type="file" name="resume" accept=".pdf,.doc,.docx">
+<br><br>
+
+<label>WHY SHOULD WE HIRE YOU?</label><br>
+<textarea name="reason" rows="5" cols="30"
+placeholder="Write about yourself"></textarea>
+<br><br>
+
+<input type="submit" value="SUBMIT">
+
+</form>
+
+</body>
+</html>
